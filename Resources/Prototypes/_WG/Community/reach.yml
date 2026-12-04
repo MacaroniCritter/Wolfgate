@@ -1,0 +1,40 @@
+# Vessel prototype made in mapping mode from "reach". Check every field before it goes in the game.
+# Grid: put reach.yml at Resources/SharedMaps/_WG/Community/reach.yml
+# Prototype: put this file, reach.vessel.yml, at Resources/Prototypes/_WG/Community/reach.yml
+# Guessed from the grid (1097 tiles), not set by the mapper: description, price, category, class, engine. Check them.
+# Set by the mapper in the export wizard: name, group, access, requireCrew.
+# The id WGReach is already a vessel in the game. Rename it.
+
+- type: vessel
+  id: WGReach
+  parent: BaseVessel
+  name: 'reach'
+  description: 'Describe the ship here.'
+  price: 280000 # appraised at 221402
+  category: Large # 1097 tiles
+  group: Shipyard
+  shuttlePath: /SharedMaps/_WG/Community/reach.yml
+  guidebookPage: null
+  class:
+  - Salvage
+  - Mercenary
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: WGReach
+  mapName: 'reach'
+  mapPath: /SharedMaps/_WG/Community/reach.yml
+  minPlayers: 0
+  stations:
+    WGReach:
+      stationProto: StandardFrontierVessel
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: 'reach {1}'
+        nameGenerator:
+          !type:NanotrasenNameGenerator
+          prefixCreator: '14'
+      - type: StationJobs
+        availableJobs:
+          Contractor: [ 0, 0 ]
