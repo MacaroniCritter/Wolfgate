@@ -4,7 +4,7 @@ meta:
   engineVersion: 291.0.4
   forkId: wolfgate-mapping
   forkVersion: 20261124-142757-5bcd597-tm740-b8438d08
-  time: 12/11/2026 19:25:59
+  time: 12/11/2026 20:20:36
   entityCount: 3087
 maps: []
 grids:
@@ -1478,8 +1478,6 @@ entities:
       - 1447
       - 620
       - 816
-      - 1895
-      - 1906
       - 1557
       - 880
       - 1558
@@ -8831,6 +8829,14 @@ entities:
       pos: 35.5,14.5
     - type: AtmosPipeColor
       color: '#990000FF'
+  - uid: 1314
+    components:
+    - type: Transform
+      parent: 513
+      rot: 4.71238898038469 rad
+      pos: 42.5,-5.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
   - uid: 1321
     components:
     - type: Transform
@@ -9938,6 +9944,14 @@ entities:
       parent: 513
       rot: 1.5707963267948966 rad
       pos: 48.5,-18.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 1895
+    components:
+    - type: Transform
+      parent: 513
+      rot: 1.5707963267948966 rad
+      pos: 36.5,-5.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
 - proto: GasPipeStraightAlt1
@@ -11525,16 +11539,7 @@ entities:
       pos: 35.5,7.5
     - type: DeviceNetwork
       deviceLists:
-      - invalid
       - 1448
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-  - uid: 1155
-    components:
-    - type: Transform
-      parent: 513
-      rot: 1.5707963267948966 rad
-      pos: 36.5,-5.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 1159
@@ -11566,6 +11571,14 @@ entities:
     - type: DeviceNetwork
       deviceLists:
       - 1445
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 1906
+    components:
+    - type: Transform
+      parent: 513
+      rot: 1.5707963267948966 rad
+      pos: 35.5,-5.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 2046
@@ -11611,6 +11624,15 @@ entities:
     - type: DeviceNetwork
       deviceLists:
       - 1448
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 1155
+    components:
+    - type: Transform
+      parent: 513
+      pos: 42.5,-4.5
     - type: AtmosPipeLayers
       pipeLayer: Secondary
     - type: AtmosPipeColor
@@ -11772,16 +11794,6 @@ entities:
     - type: DeviceNetwork
       deviceLists:
       - 1451
-    - type: AtmosPipeLayers
-      pipeLayer: Secondary
-    - type: AtmosPipeColor
-      color: '#990000FF'
-  - uid: 1314
-    components:
-    - type: Transform
-      parent: 513
-      rot: 4.71238898038469 rad
-      pos: 42.5,-5.5
     - type: AtmosPipeLayers
       pipeLayer: Secondary
     - type: AtmosPipeColor
@@ -12738,14 +12750,6 @@ entities:
     - type: Transform
       parent: 513
       pos: 39.5,14.5
-  - uid: 1895
-    components:
-    - type: Transform
-      parent: 513
-      pos: 42.5,-5.5
-    - type: DeviceNetwork
-      deviceLists:
-      - 841
   - uid: 1896
     components:
     - type: Transform
@@ -12756,14 +12760,6 @@ entities:
     - type: Transform
       parent: 513
       pos: 36.5,3.5
-  - uid: 1906
-    components:
-    - type: Transform
-      parent: 513
-      pos: 36.5,-5.5
-    - type: DeviceNetwork
-      deviceLists:
-      - 841
   - uid: 1938
     components:
     - type: Transform
@@ -17397,6 +17393,8 @@ entities:
     - type: Transform
       parent: 513
       pos: 35.485992,-6.4696693
+    - type: Physics
+      canCollide: False
 - proto: ShiptestBlueCorpoCorner
   entities:
   - uid: 1010
@@ -21132,21 +21130,29 @@ entities:
     - type: Transform
       parent: 513
       pos: 36.611423,-4.405761
+    - type: Physics
+      canCollide: False
   - uid: 2723
     components:
     - type: Transform
       parent: 513
       pos: 36.63226,-4.1036777
+    - type: Physics
+      canCollide: False
   - uid: 2724
     components:
     - type: Transform
       parent: 513
       pos: 36.59059,-5.0203443
+    - type: Physics
+      canCollide: False
   - uid: 2727
     components:
     - type: Transform
       parent: 513
       pos: 36.59059,-4.6974277
+    - type: Physics
+      canCollide: False
 - proto: WGRopeTowCableCoil
   entities:
   - uid: 468
@@ -21154,21 +21160,29 @@ entities:
     - type: Transform
       parent: 513
       pos: 35.56976,-4.9890943
+    - type: Physics
+      canCollide: False
   - uid: 2720
     components:
     - type: Transform
       parent: 513
       pos: 35.56976,-4.687011
+    - type: Physics
+      canCollide: False
   - uid: 2725
     components:
     - type: Transform
       parent: 513
       pos: 35.62184,-4.155761
+    - type: Physics
+      canCollide: False
   - uid: 2726
     components:
     - type: Transform
       parent: 513
       pos: 35.580173,-4.3640943
+    - type: Physics
+      canCollide: False
 - proto: WGShower
   entities:
   - uid: 760
